@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title></title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+  <body>
+    <h1><%= welcomeMessage %></h1>
+    <% for (const place of places) { %>
+      <p><%= place.name %> - <%= place.country %></p>
+      <% if(place.isPopular){%>
+         <p>It is a popular destination.</p>
+      <%}%>
+    <%}%>
+      <script>
+        alert("Welcome to our Travel Website!");
+    </script>
+  </body>
+</html>

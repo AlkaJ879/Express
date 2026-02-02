@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title></title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+  <body>
+    <h1><%= storeName  %></h1>
+    <ul>
+      <% for (const book of Books) {%>
+           <li><%= book.title %> by <%= book.author%></li>
+     <% } %>
+    </ul>
+    <script>
+      console.log("Welcome to my Book Store")
+    </script>
+  </body>
+</html>
